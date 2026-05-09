@@ -1,6 +1,5 @@
 streamlit
 pandas
-random
-base64
-io
 openpyxl
+streamlit-drawable-canvas
+gTTS
