@@ -1,0 +1,6 @@
+streamlit
+pandas
+random
+base64
+io
+openpyxl
